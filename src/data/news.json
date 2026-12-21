@@ -1,11 +1,19 @@
 [
   {
-    "date": "October 2026",
-    "headline": "PhD recruitment at UCL",
-    "summary": "I'm looking for prospective PhD students interested in AI evaluation, auditing and interpretability, or computational models of human language use. I have funding for one position at UCL, recruited through the ELLIS PhD Programme. Applications close on 31 October 2026. The strongest candidates may also be put forward for other funding programmes.",
+    "date": "December 2026",
+    "headline": "Postdoc opportunity at UCL coming soon",
+    "summary": "There will soon be a new postdoctoral position in the lab, working on how beliefs and goals are represented and guide decisions in AI agents. The project will combine neural network interpretability with behavioural experiments to test causal explanations of agents' actions, develop auditing benchmarks, and extend these methods to larger models, longer tasks and automated audits. Please get in touch if interested.",
     "links": [
-      { "label": "Working with me", "url": "/working-with-me" },
-      { "label": "Apply through ELLIS", "url": "https://apply.ellis.eu/" }
+      { "label": "Postdoc opportunity", "url": "/working-with-me#postdoc-opportunity" },
+      { "label": "Get in touch", "url": "mailto:m.giulianelli@ucl.ac.uk" }
+    ]
+  },
+  {
+    "date": "October 2026",
+    "headline": "Starting Parallax with Gabriele Sarti",
+    "summary": "Gabriele Sarti and I have started Parallax, a non-profit research lab developing open methods and tools for white-box auditing of frontier AI agents. We combine behavioural evidence with analyses of models' internal beliefs, goals and plans to understand why agents fail and test competing explanations of their decisions. Our aim is to make these methods practical for independent evaluators, model developers and public institutions.",
+    "links": [
+      { "label": "Parallax", "url": "https://parallx.ai/about" }
     ]
   },
     {

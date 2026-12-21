@@ -111,7 +111,7 @@ function byLastName(a: any, b: any) {
   )}
 
   {/* SPAR Mentees */}
-  {people.spar_mentees && people.spar_mentees.length > 0 && (
+  {!people.hidden_sections.includes("spar_mentees") && people.spar_mentees && people.spar_mentees.length > 0 && (
     <>
       <div class="divider my-4"></div>
       <div class="text-2xl font-bold mb-4">SPAR Mentees</div>
@@ -141,7 +141,7 @@ function byLastName(a: any, b: any) {
   )}
 
   {/* Collaborators */}
-  {people.collaborators && people.collaborators.length > 0 && (
+  {!people.hidden_sections.includes("collaborators") && people.collaborators && people.collaborators.length > 0 && (
     <>
       <div class="divider my-4"></div>
       <div class="text-2xl font-bold mb-4">Collaborators</div>

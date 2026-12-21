@@ -1,4 +1,5 @@
 {
+  "hidden_sections": ["spar_mentees", "collaborators"],
   "postdocs": [
     {
       "name": "Philipp Altmann",
@@ -10,6 +11,14 @@
     }
   ],
   "phd_students": [
+    {
+      "name": "Ivy Chan",
+      "subrole": "Second supervisor; main supervisor: Avital Hahamy",
+      "topic": "Perception, memory and computational models of experience integration",
+      "photo": null,
+      "url": "https://ivychan.site",
+      "hidden": false
+    },
     {
       "name": "Francesco Cipriani",
       "subrole": "Co-supervised with Miloš Stanojević",
@@ -32,7 +41,7 @@
       "topic": "Belief formation and evidence interpretation in language models",
       "photo": "/photos/eva-lash.jpeg",
       "url": "https://profiles.ucl.ac.uk/105713-eva-lash",
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "David Chanin",

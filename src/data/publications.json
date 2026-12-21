@@ -3,6 +3,22 @@
     "section": "publication",
     "year": 2026,
     "selected": false,
+    "authors": "Alexandru Dimofte, David Bau, Mario Giulianelli, Gabriele Sarti",
+    "title": "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability",
+    "venue": "Preprint",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://doi.org/10.48550/arXiv.2611.38349"
+      }
+    ],
+    "id": "model-internals-speak-volumes-j-lens-loudness-predicts-decodability",
+    "kind": "preprint"
+  },
+  {
+    "section": "publication",
+    "year": 2026,
+    "selected": false,
     "authors": "Ayse Sila Okcu, Weisheng Wang, Tongmeng Xie, Niall Dalton, Angelos Nalmpantis, Raghu Arghal, Mario Giulianelli",
     "title": "The belief-action gap in language model agents",
     "venue": "Preprint",
@@ -73,13 +89,13 @@
     "section": "publication",
     "year": 2026,
     "selected": false,
-    "authors": "Goncalo Guiomar, Elia Torre, Pehuen Moure, Victoria Shavina, Mario Giulianelli, Shih-Chii Liu, Valerio Mante",
-    "title": "Reasoning aligns language models to human inference",
+    "authors": "Gonçalo Guiomar, Elia Torre, Victoria Shavina, Pehuen Moure, Mario Giulianelli, Shih-Chii Liu, Valerio Mante",
+    "title": "Reasoning under uncertainty in humans and language models",
     "venue": "NeurIPS 2026 (also presented at the ICML 2026 Mech Interp Workshop and Combining Theory and Benchmarks Workshop)",
     "links": [
       {
         "label": "PDF",
-        "url": "https://openreview.net/forum?id=SszVEekJTW"
+        "url": "https://doi.org/10.48550/arXiv.2602.08693"
       }
     ]
   },
