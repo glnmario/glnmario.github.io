@@ -4,7 +4,12 @@
     "event": "Lightning talk: Parallax research update",
     "host": "LISA Scaling Exchange",
     "location": "London, UK",
-    "links": [],
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/documents/lisa-scaling-exchange-18nov2026.pdf"
+      }
+    ],
     "id": "talk-2026-11-18-lisa-scaling-exchange",
     "title": "Parallax research update"
   },
@@ -14,6 +19,10 @@
     "host": "Integreat, Norwegian Centre for Knowledge-driven Machine Learning",
     "location": "Oslo, Norway",
     "links": [
+      {
+        "label": "Slides",
+        "url": "/documents/integreat-oslo-10nov2026.pdf"
+      },
       { "label": "Event", "url": "https://www.integreat.no/events/public/tuesday-seminars/2026/1110.html" }
     ]
   },
