@@ -13,8 +13,8 @@
   "phd_students": [
     {
       "name": "Ivy Chan",
-      "subrole": "Second supervisor; main supervisor: Avital Hahamy",
-      "topic": "Perception, memory and computational models of experience integration",
+      "subrole": "Co-supervised with Avital Hahamy",
+      "topic": "Neural reactivation and narrative understanding in multimodal foundation models",
       "photo": "/photos/ivy-chan.jpeg",
       "url": "https://ivychan.site",
       "hidden": false
