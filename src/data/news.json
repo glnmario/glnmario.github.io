@@ -1,8 +1,8 @@
 [
   {
     "date": "December 2026",
-    "headline": "Postdoc opportunity at UCL coming soon",
-    "summary": "I will soon be recruiting a postdoctoral researcher to work on white-box auditing of AI agents. The project will investigate how beliefs and goals are represented within models and use causal interventions to test how they shape agents' decisions. We will develop methods and benchmarks for auditing larger models on complex tasks, alongside tools to automate these investigations. Please get in touch if interested.",
+    "headline": "Postdoc opportunity at UCL and Parallax coming soon",
+    "summary": "I will soon be recruiting a postdoctoral researcher for a position shared between my Language and Information Processing Lab at UCL and Parallax. The project focuses on white-box auditing of AI agents, developing methods to recover beliefs and goals from model internals and test their causal role in decisions. We will extend these methods to larger models and longer tasks, and develop benchmarks and automated auditing tools. Please get in touch if interested.",
     "links": [
       { "label": "Postdoc opportunity", "url": "/working-with-me#postdoc-opportunity" },
       { "label": "Get in touch", "url": "mailto:m.giulianelli@ucl.ac.uk" }
