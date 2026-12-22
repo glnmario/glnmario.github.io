@@ -2,7 +2,7 @@
   {
     "date": "December 2026",
     "headline": "Postdoc opportunity at UCL coming soon",
-    "summary": "There will soon be a new postdoctoral position in the lab, working on how beliefs and goals are represented and guide decisions in AI agents. The project will combine neural network interpretability with behavioural experiments to test causal explanations of agents' actions, develop auditing benchmarks, and extend these methods to larger models, longer tasks and automated audits. Please get in touch if interested.",
+    "summary": "There will soon be a new postdoctoral position in the lab, working on white-box auditing of AI agents. The project will develop methods to recover beliefs and goals from model internals, test their causal role through interventions, and scale counterfactual auditing to larger models and longer agent trajectories. It will also develop benchmarks and automated auditing tools. Please get in touch if interested.",
     "links": [
       { "label": "Postdoc opportunity", "url": "/working-with-me#postdoc-opportunity" },
       { "label": "Get in touch", "url": "mailto:m.giulianelli@ucl.ac.uk" }
