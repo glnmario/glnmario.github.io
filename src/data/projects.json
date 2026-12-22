@@ -1,5 +1,17 @@
 [
   {
+    "title": "OpenMind: Counterfactual Auditing of Decision-Making in AI Agents",
+    "short_label": "OpenMind",
+    "featured": true,
+    "status": "Upcoming",
+    "period": "2027–2029",
+    "summary": "Developing and validating experimental methods for testing causal explanations of AI decisions.",
+    "description": "OpenMind develops an experimental methodology for assessing whether explanations of AI decisions are supported by evidence from model internals. The project will establish controlled test cases and validation benchmarks, develop methods for translating internal activity into interpretable descriptions of beliefs and goals, and test these explanations through causal interventions and counterfactual predictions. It will examine the reliability and limits of these methods across models and tasks, and develop protocols for automated investigations that report evidence and uncertainty. Funded by UKRI.",
+    "image": null,
+    "image_alt": null,
+    "links": []
+  },
+  {
     "title": "Measuring and Steering Goal-Directedness in AI Agents",
     "short_label": "Goal-Directedness",
     "featured": true,
@@ -29,7 +41,7 @@
     "title": "Project Telos: Modelling, Measuring, and Intervening on Goal-directed Behaviour in AI systems",
     "short_label": "Telos",
     "featured": true,
-    "status": "Ongoing",
+    "status": "Complete",
     "period": "2025-2026",
     "summary": "Kick-starting a research programme on modelling, measuring, and intervening on goal-directed behaviour in language model agents.",
     "description": "Project Telos develops a general framework for detecting and measuring goal-directedness in AI sytems agents—an essential step for solving the alignment problem—by combining behavioural and representational analyses. Our aim is to enable high-confidence claims about which goals an AI is pursuing, and how consistently it acts towards them. Funded by SPAR and Cohere.",
@@ -41,8 +53,12 @@
         "url": "https://www.lesswrong.com/posts/WHbDLytjFZrMSJsL2/modelling-measuring-and-intervening-on-goal-directed?utm_campaign=post_share&utm_source=link"
       },
       {
-        "label": "Paper",
-        "url": "https://openreview.net/forum?id=OqYz3v9111 "
+        "label": "Goal Directedness paper",
+        "url": "https://openreview.net/forum?id=OqYz3v9111"
+      },
+      {
+        "label": "Belief Action Gap paper",
+        "url": "https://doi.org/10.48550/arXiv.2610.17444"
       },
       {
         "label": "Interp Code",
