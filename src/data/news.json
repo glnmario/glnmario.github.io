@@ -10,7 +10,7 @@
   },
   {
     "date": "October 2026",
-    "headline": "Starting Parallax with Gabriele Sarti",
+    "headline": "Starting Parallax",
     "summary": "Gabriele Sarti and I have started Parallax, a non-profit research lab developing open methods and tools for white-box auditing of frontier AI agents. We combine behavioural evidence with analyses of models' internal beliefs, goals and plans to understand why agents fail and test competing explanations of their decisions. Our aim is to make these methods practical for independent evaluators, model developers and public institutions.",
     "links": [
       { "label": "Parallax", "url": "https://parallx.ai/about" }
